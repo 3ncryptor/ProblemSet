@@ -411,6 +411,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium | 2026-10-18 |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard | 2026-10-17 |
 | 0577 | [Employee Bonus](0577-employee-bonus/README.md) | Easy | 2026-10-16 |
 | 0197 | [Rising Temperature](0197-rising-temperature/README.md) | Easy | 2026-10-15 |
@@ -425,4 +426,3 @@
 | 0001 | [Two Sum](0001-two-sum/README.md) | Easy | 2026-10-06 |
 | 0724 | [Find Pivot Index](0724-find-pivot-index/README.md) | Easy | 2026-09-29 |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-09-28 |
-| 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium | 2026-09-27 |

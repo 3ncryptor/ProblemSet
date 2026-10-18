@@ -12,11 +12,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "210 ms",
+  "runtime": "249 ms",
   "memory": "20 MB",
-  "submissionId": "2155297440",
-  "acceptedAt": "2026-09-27T18:53:33.046Z",
-  "updatedAt": "2026-09-27T18:53:33.963Z",
+  "submissionId": "2175659947",
+  "acceptedAt": "2026-10-18T18:38:24.731Z",
+  "updatedAt": "2026-10-18T18:38:25.777Z",
   "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-  "version": 2
+  "version": 3
 }
