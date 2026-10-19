@@ -8,7 +8,7 @@
 | --- | --- |
 | Runtime | 0 ms |
 | Memory | 20.5 MB |
-| Submission Date | 2026-10-06T18:17:20.569Z |
+| Submission Date | 2026-10-19T20:26:32.280Z |
 | Platform | leetcode |
 
 ## Problem Statement
