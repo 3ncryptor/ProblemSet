@@ -36,6 +36,7 @@
     "leetcode/0196-delete-duplicate-emails",
     "leetcode/0184-department-highest-salary",
     "leetcode/0197-rising-temperature",
-    "leetcode/0577-employee-bonus"
+    "leetcode/0577-employee-bonus",
+    "leetcode/0049-group-anagrams"
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "49",
+  "frontendId": "49",
+  "title": "Group Anagrams",
+  "slug": "group-anagrams",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Sorting"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "15 ms",
+  "memory": "24.4 MB",
+  "submissionId": "2205388706",
+  "acceptedAt": "2026-11-28T21:04:58.862Z",
+  "updatedAt": "2026-11-28T21:05:00.176Z",
+  "url": "https://leetcode.com/problems/group-anagrams/",
+  "version": 1
+}

@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**37** problems solved — 25 Easy · 11 Medium · 1 Hard
+**38** problems solved — 25 Easy · 12 Medium · 1 Hard
 
 ## Contents
 
@@ -22,6 +22,7 @@
 | 0015 | [3Sum](0015-3sum/README.md) | Medium | Array, Two Pointers, Sorting |
 | 0027 | [Remove Element](0027-remove-element/README.md) | Easy | Array, Two Pointers |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium | Array, Backtracking |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium | Array, Hash Table, String, Sorting |
 | 0050 | [Pow(x, n)](0050-powx-n/README.md) | Medium | Math, Recursion |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy | Array, Math |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | Array, Backtracking, Bit Manipulation |
@@ -84,7 +85,7 @@
 | 3024 | [Type of Triangle](3024-type-of-triangle/README.md) | Array, Math, Sorting, Polygons |
 | 3232 | [Find if Digit Game Can Be Won](3232-find-if-digit-game-can-be-won/README.md) | Array, Math |
 
-### Medium (11)
+### Medium (12)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -92,6 +93,7 @@
 | 0011 | [Container With Most Water](0011-container-with-most-water/README.md) | Array, Two Pointers, Greedy |
 | 0015 | [3Sum](0015-3sum/README.md) | Array, Two Pointers, Sorting |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Array, Backtracking |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Array, Hash Table, String, Sorting |
 | 0050 | [Pow(x, n)](0050-powx-n/README.md) | Math, Recursion |
 | 0078 | [Subsets](0078-subsets/README.md) | Array, Backtracking, Bit Manipulation |
 | 0176 | [Second Highest Salary](0176-second-highest-salary/README.md) | Database |
@@ -109,7 +111,7 @@
 ## By Topic
 
 <details>
-<summary>Array (18)</summary>
+<summary>Array (19)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -119,6 +121,7 @@
 | 0015 | [3Sum](0015-3sum/README.md) | Medium |
 | 0027 | [Remove Element](0027-remove-element/README.md) | Easy |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
@@ -208,12 +211,13 @@
 </details>
 
 <details>
-<summary>Hash Table (3)</summary>
+<summary>Hash Table (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0001 | [Two Sum](0001-two-sum/README.md) | Easy |
 | 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
 | 0387 | [First Unique Character in a String](0387-first-unique-character-in-a-string/README.md) | Easy |
 
 </details>
@@ -310,22 +314,24 @@
 </details>
 
 <details>
-<summary>Sorting (3)</summary>
+<summary>Sorting (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0015 | [3Sum](0015-3sum/README.md) | Medium |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
 | 2974 | [Minimum Number Game](2974-minimum-number-game/README.md) | Easy |
 | 3024 | [Type of Triangle](3024-type-of-triangle/README.md) | Easy |
 
 </details>
 
 <details>
-<summary>String (5)</summary>
+<summary>String (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
 | 0387 | [First Unique Character in a String](0387-first-unique-character-in-a-string/README.md) | Easy |
 | 0657 | [Robot Return to Origin](0657-robot-return-to-origin/README.md) | Easy |
 | 2114 | [Maximum Number of Words Found in Sentences](2114-maximum-number-of-words-found-in-sentences/README.md) | Easy |
@@ -375,7 +381,7 @@
 </details>
 
 <details>
-<summary>python3 (25)</summary>
+<summary>python3 (26)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -387,6 +393,7 @@
 | 0015 | [3Sum](0015-3sum/README.md) | Medium |
 | 0027 | [Remove Element](0027-remove-element/README.md) | Easy |
 | 0039 | [Combination Sum](0039-combination-sum/README.md) | Medium |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
 | 0050 | [Pow(x, n)](0050-powx-n/README.md) | Medium |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
@@ -411,6 +418,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium | 2026-11-28 |
 | 0001 | [Two Sum](0001-two-sum/README.md) | Easy | 2026-10-19 |
 | 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/README.md) | Medium | 2026-10-18 |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard | 2026-10-17 |
@@ -425,4 +433,3 @@
 | 0180 | [Consecutive Numbers](0180-consecutive-numbers/README.md) | Medium | 2026-10-08 |
 | 0175 | [Combine Two Tables](0175-combine-two-tables/README.md) | Easy | 2026-10-07 |
 | 0724 | [Find Pivot Index](0724-find-pivot-index/README.md) | Easy | 2026-09-29 |
-| 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-09-28 |

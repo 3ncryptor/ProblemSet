@@ -471,5 +471,20 @@
     ],
     "language": "mysql",
     "acceptedAt": "2026-10-16T17:33:24.535Z"
+  },
+  {
+    "folderId": "leetcode/0049-group-anagrams",
+    "frontendId": "49",
+    "title": "Group Anagrams",
+    "slug": "group-anagrams",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Sorting"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-11-28T21:04:58.862Z"
   }
 ]

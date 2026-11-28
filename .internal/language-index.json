@@ -24,7 +24,8 @@
     "leetcode/3019-number-of-changing-keys",
     "leetcode/0657-robot-return-to-origin",
     "leetcode/0078-subsets",
-    "leetcode/0724-find-pivot-index"
+    "leetcode/0724-find-pivot-index",
+    "leetcode/0049-group-anagrams"
   ],
   "javascript": [
     "leetcode/2667-create-hello-world-function",
